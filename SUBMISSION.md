@@ -20,10 +20,6 @@
 - **AI disclosure:** produced with Muse (Meta) Spark 1.3. David Balsa
   authorized the work and did not personally check the computation.
 - **Peer review:** not peer reviewed.
-- **Proposed repository:** `erdos-451-exact-nk-111-121`
 - **Date:** 2026-12-25
-
-Package prepared locally; not yet published (coordinator publishes in a
-staggered manner).
 
 - **Repository:** https://github.com/davidbp87-droid/erdos-451-exact-nk-111-121
