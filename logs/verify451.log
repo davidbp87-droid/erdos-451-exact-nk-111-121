@@ -1,0 +1,13 @@
+residue lemma matches direct definition on 1500 samples
+linear scan reproduces exact table k=1..30
+all 11 claimed values admissible (direct gcd test)
+alt wheel k=111: 14729 candidates, none admissible below 227926762 (0.0s)
+alt wheel k=112: 170731 candidates, none admissible below 31783595428 (0.4s)
+alt wheel k=113: 2123379 candidates, none admissible below 4278208988 (0.5s)
+alt wheel k=114: 4516831 candidates, none admissible below 11261144480 (0.8s)
+alt wheel k=115: 32910347 candidates, none admissible below 102850757593 (5.1s)
+alt wheel k=116: 25871901 candidates, none admissible below 102850757594 (4.6s)
+alt wheel k=117: 28593571 candidates, none admissible below 147061214508 (4.2s)
+alt wheel k=118: 21669370 candidates, none admissible below 147061214509 (4.1s)
+negative controls rejected as required: 3
+PASS verify451

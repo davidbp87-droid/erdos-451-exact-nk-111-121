@@ -1,0 +1,4 @@
+Clean-copy test 2026-12-25: package copied to /tmp/clean-451, data/ removed, then:
+  nice -n 19 python3 solve451.py
+  nice -n 19 python3 verify451.py
+Result: PASS solve451 / PASS verify451 (ALL_CLEAN_COPY_PASS)
