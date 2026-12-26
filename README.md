@@ -1,5 +1,8 @@
 # Erdős Problem #451 — exact values n_k certified for 111 ≤ k ≤ 121
 
+> **Correction / citation update (2026-12-26).** The numbers were already in OEIS A386620 (submission ssu5f7); the contribution here is the independent check of minimality. Any wording below presenting the values themselves as new is withdrawn. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 **Status: PARTIAL finite result. This is not a complete solution of Erdős
 Problem #451 and is not prize-eligible** (no prize is attached to #451).
 The problem asks for the growth of n_k; this package only certifies eleven
